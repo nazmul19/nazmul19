@@ -1,33 +1,113 @@
-# 💫 About Me:
-I am currently focused on developing CRM-agnostic Key Account Management solutions at DemandFarm. My primary goal is to build scalable, high-performance applications like Account Central, which enable sales teams to manage client relationships more effectively and identify new business opportunities.
+<div align="center">
 
-I enjoy collaborating on innovative SaaS projects, CRM integrations, and enterprise-level applications. Tackling complex technical challenges, particularly in building scalable solutions and enhancing user experiences, is something I find deeply rewarding.
+# MD Nazmul Hassan
 
-At the moment, I’m looking for insights into advanced machine learning and AI-driven solutions to enhance key account management. I’m also exploring ways to improve automation in CRM systems and refine strategies for predictive analytics to boost client retention and sales growth. Additionally, I’m interested in learning about tools that streamline multi-CRM integration and data migration while minimizing downtime.
+### AI Engineer & Engineering Leader
 
-On the learning front, I’m diving into how Generative AI (GenAI) can be used to optimize key account management, automate workflows, and provide predictive insights. I'm also exploring the technical aspects of improving sales call handling through automation, AI-powered coaching, and data-driven decision-making to elevate customer interactions.
+*Building production-grade AI that ships — from prototype to planet-scale.*
 
-And here’s a fun fact: the prototype I originally built on SugarCRM later evolved into DemandFarm, a fully-fledged company that’s now shaping the future of Key Account Management!
+[![Portfolio](https://img.shields.io/badge/Portfolio-nazmul19.github.io-7c5cff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://nazmul19.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmul-dev/)
+[![Email](https://img.shields.io/badge/Email-19nazmul19@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:19nazmul19@gmail.com)
 
+📍 Pune, India · Director of Engineering @ DemandFarm · 14+ years experience
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/md-nazmul-hassan-173a5917) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@nazmulhassan2) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nazmul19&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=nazmul19&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nazmul19&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=nazmul19&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=nazmul19&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=nazmul19&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/nazmulhassan2@gmail.com  ) 
+## About
+
+I'm an analytical, hands-on engineering leader who never stopped building. Over **14+ years at DemandFarm**, I grew from Product Engineer to Director of Engineering — scaling teams, architecture, and now **Generative AI capabilities** for 20+ global B2B enterprises.
+
+Today my focus is **applied AI engineering**: designing agentic systems that turn messy enterprise data — CRM records, call transcripts, meetings — into actionable, strategic insight. I orchestrate LLMs with **LangGraph**, route them safely through gateways like **Portkey**, and ground them in production infrastructure built to scale.
+
+**How I operate:** AI-first · Ship fast · Security-minded (SOC 2 & ISO 27001) · Scale-ready · People-first
+
+➡️ **[View full portfolio →](https://nazmul19.github.io)**
+
+---
+
+## Featured Projects
+
+Hands-on builds spanning enterprise integration, SaaS platforms, and applied AI.
+
+<a href="https://github.com/nazmul19/hubspot-sf-connector">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nazmul19&repo=hubspot-sf-connector&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&icon_color=22d3ee&text_color=9a9aa6" alt="hubspot-sf-connector" />
+</a>
+<a href="https://github.com/nazmul19/geofencing-app">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nazmul19&repo=geofencing-app&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&icon_color=22d3ee&text_color=9a9aa6" alt="geofencing-app" />
+</a>
+<a href="https://github.com/nazmul19/neighborhood-library">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nazmul19&repo=neighborhood-library&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&icon_color=22d3ee&text_color=9a9aa6" alt="neighborhood-library" />
+</a>
+<a href="https://github.com/nazmul19/book-store">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nazmul19&repo=book-store&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&icon_color=22d3ee&text_color=9a9aa6" alt="book-store" />
+</a>
+<a href="https://github.com/nazmul19/growth-platform">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nazmul19&repo=growth-platform&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&icon_color=22d3ee&text_color=9a9aa6" alt="growth-platform" />
+</a>
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**hubspot-sf-connector**](https://github.com/nazmul19/hubspot-sf-connector) | One-way CRM connector syncing HubSpot Contacts & Companies to Salesforce | JavaScript · SQLite |
+| [**geofencing-app**](https://github.com/nazmul19/geofencing-app) | Location-aware geofencing application with PostgreSQL backend | JavaScript · Docker |
+| [**neighborhood-library**](https://github.com/nazmul19/neighborhood-library) | Library management — catalog, members, lending & returns | FastAPI · Next.js · PostgreSQL |
+| [**book-store**](https://github.com/nazmul19/book-store) | Full-stack library management system | NestJS · React · PostgreSQL · Redis |
+| [**pharmapulse**](https://github.com/nazmul19/pharmapulse) | Pharmacy operations & prescription management platform | — |
+| [**growth-platform**](https://github.com/nazmul19/growth-platform) | Backend API for AI Vibe Growth Platform with campaign analytics | NestJS · TypeScript · SQLite |
+
+---
+
+## Technical Arsenal
+
+**Generative AI & LLMs**
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-7c5cff?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-22d3ee?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Backend & Architecture**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Data & Integrations**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+
+**Cloud & DevOps**
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Frontend**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=flat-square)
+
+---
+
+## GitHub Activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=nazmul19&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&icon_color=22d3ee&text_color=9a9aa6&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nazmul19&theme=tokyonight&hide_border=true&background=060608&ring=7c5cff&fire=22d3ee&currStreakNum=9a9aa6&sideNums=9a9aa6&currStreakLabel=7c5cff&dates=62626e" alt="GitHub Streak" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazmul19&theme=tokyonight&hide_border=true&bg_color=060608&title_color=7c5cff&text_color=9a9aa6&layout=compact&include_all_commits=true&count_private=true" alt="Top Languages" width="48%" />
+
+---
+
+<div align="center">
+
+### Let's build something intelligent.
+
+Interested in AI engineering, GenAI strategy, or scaling your platform? I'd love to chat.
+
+**[nazmul19.github.io](https://nazmul19.github.io)** · **19nazmul19@gmail.com** · **+91 98343 29530**
+
+</div>
